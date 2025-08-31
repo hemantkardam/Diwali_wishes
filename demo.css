@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.box{
+    background: linear-gradient(to right, #ff7e5f, #feb47b);
+    background-color: #ff7e5f;
+    height: 300px;
+    border: 1px solid #feb47b;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin: 20px;
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.box2{
+    background: linear-gradient(to right, #43cea2, #185a9d);
+    background-color: #43cea2;
+    height: 300px;
+    border: 1px solid #185a9d;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin: 20px;
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.text-danger{
+    color:red;
+}

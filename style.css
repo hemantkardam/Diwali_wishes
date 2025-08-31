@@ -1,0 +1,275 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: rgba(249, 149, 1, 1);
+    
+}
+
+/* Line created  */
+.horizontal-divider{
+display: flex;
+justify-content: space-evenly;
+align-items: center;
+margin:auto ;
+margin-block:2rem ;
+gap: 1px;
+}
+
+.horizontal-Line{
+    width: 468.00107647873557px;
+height: 0px;
+border-width: 3px;
+border: 3px solid rgba(251, 216, 164, 1)
+}
+.circle{
+width: 10px;
+height: 10px;
+background: rgba(251, 216, 164, 1);
+
+border-radius: 50%;
+
+}
+.hero{
+    /* min-height: 100vh; */
+    background-image: url(./images/Hero.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.Jhalar{
+    width: 100%;
+    max-width: 300px;
+    height: 270px;
+    margin-left: 1rem;
+}
+.para_audio{        
+    margin-left: 16rem;
+}
+.para_audio p{
+ font-weight: 400;
+    font-size: 1.5rem;
+    font-family: 'salsa';
+    margin-bottom: 0.5rem;
+}
+audio::-webkit-media-controls-panel {
+  background-color: rgba(251, 216, 164, 1);
+}
+.audio{
+    max-width: max-content;
+    border-radius: 2.5rem;
+    background-color:  rgba(251, 216, 164, 1);
+    display: flex;
+    border-radius: 45px;
+    align-items: center;
+    padding-left: 1rem;
+}
+
+.audio span{
+    font-family: Salsa;
+    font-weight: 400;
+    font-size: 16px;
+    margin-left: 0.5rem;    
+}
+#sound_icon1{
+    margin-left:0.5rem ;
+}
+
+.diya{
+    width: 100%;
+    max-width: 335px;
+    height: 335px;
+    opacity: 1;
+}
+
+
+
+/* Section Laxmi Ganesh ji start here */
+
+.Laxmi_ganesh_ji{
+    font-family: Style Script;
+font-weight: 400;
+font-size: 70.04px;
+text-align: center;
+}
+
+.Laxmi_ganesh_ji img{
+    max-width: 850px;
+    min-height: 500px;
+}
+
+
+/*Section Laxmi Ganesh ji ends here   */
+
+/* Section Girl start here */
+
+.girl{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 1rem;
+}
+.text{
+max-width: 855px;
+min-height: 553px;
+background-color: white;
+border-radius: 1.5rem;
+padding: 5rem;
+box-sizing: border-box;
+}
+.text p{
+    margin-block:1rem ;
+font-family: Salsa;
+font-weight: 400;
+font-size: 45.92px;
+}
+.girl img{
+    margin-left: -105px;
+    max-width: 300.8928527832031px;
+min-height: 680.6154174804688px;
+
+
+}
+
+/* Girln section end here */
+
+/* Footer start */
+
+.container{
+    max-width: 1377px;
+/* min-height: 311px; */
+display: flex;
+margin: auto;
+border-radius: 25px;
+background-color: rgba(255, 246, 233, 1);
+padding: 24px 33px;
+box-sizing: border-box;width: 655;
+
+
+}
+.container-img{
+max-width: 400px;
+width: 50%;
+min-height: 350px;
+
+}
+.footer{
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    max-width: 1377px;
+    /* min-height: 711px; */
+    gap: 3rem;
+
+}
+footer{
+    margin-bottom: 3rem;
+    display: flex;
+    flex-direction: column;
+    margin-inline:1rem ;
+}
+footer .first-p{
+max-width: 411px;
+min-height: 40px;
+font-family: Salsa;
+font-weight: 400;
+font-size: 24px;
+color: rgba(0, 0, 0, 1);
+}
+footer .second-p{
+max-width: 941.5701904296875px;
+min-height: 93.09540557861328px;
+font-family: Style Script;
+font-weight: 400;
+font-size: 70.5px;
+color: rgba(30, 30, 30, 1);
+
+}
+footer .third-p{
+max-width: 253px;
+min-height: 20px;
+font-family: Salsa;
+font-weight: 400;
+font-size: 16px;
+color: rgba(0, 0, 0, 1);
+align-self: flex-end;
+}
+
+/* Footer end here */
+@media (width<850px){
+    #diya2,.sound_icon,.audio span{
+        display: none;
+    }
+    .hero{
+        background-image: unset;
+    }
+    .hero{
+        display: flex;
+        flex-direction: column;
+    }
+ 
+    .hero div{
+        margin: unset;
+        align-self: center;
+    }
+    .para_audio p{
+        font-size: 20px;
+    }
+    .Jhalar{
+        max-width: 180px;
+        min-height: 50px;
+        height: 100%;
+    }
+    .diya{
+        align-self: flex-end;
+        max-width: 220px;
+        min-height: 200px;
+    }
+    .Laxmi_ganesh_ji img{
+        max-width:  292px;
+        min-height: 163Px;
+}
+.text p{
+    font-size: 16px;
+}
+.Laxmi_ganesh_ji{
+font-size: 24.06px;
+}
+footer .first-p
+{
+    font-size: 14px;
+}
+footer .second-p{
+font-size: 1.5rem;
+}
+footer .third-p{
+font-size: 12px;
+}
+.girl img{
+    max-width: 103px;
+min-height: 221.84616088867188px;
+margin-left: -25px;
+}
+
+.text{
+    max-width: 205px;
+min-height: 199px;
+padding: 1rem;
+box-sizing: border-box ;
+}
+
+.container-img{
+max-width: 138px;
+min-height: 138px;
+height: 100%;
+}
+.horizontal-Line{
+   width: 121.86562565194366px;
+border-width: 0.78px;
+}
+.circle{
+    width: 2.6039605140686035px;
+height: 2.6039605140686035px;
+}
+}
